@@ -175,9 +175,7 @@ This project was developed to practice:
 - Building and running Docker images and containers.
 - Understanding the fundamentals of application containerization.
 
-## License
-
-This project is open-source and available under the MIT License.
+ 
 
 ---
 
